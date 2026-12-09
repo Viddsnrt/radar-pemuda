@@ -1,0 +1,11 @@
+# Sumber: BPS, Tingkat Pengangguran Terbuka Berdasarkan Kelompok Umur (Persen; nasional, Sakernas Agustus)
+# URL: https://www.bps.go.id/id/statistics-table/2/MTE4MCMy/tingkat-pengangguran-terbuka-berdasarkan-kelompok-umur.html
+# Terakhir diperbarui BPS: 30 Januari 2026; diambil 8 Desember 2026
+# Catatan: TPT gabungan 15-24 tahun Agustus 2025 = 16,89% dan Agustus 2026 = 17,50% berasal dari rilis BPS 5 Nov 2026 (dikutip Kontan, 8 Nov 2026), bukan dari tabel ini.
+2019	15-19|26,12;20-24|15,64;25-29|7,19;30-34|3,52;35-39|2,25;40-44|2,06;45-49|1,81;50-54|1,65;55-59|1,30;60 keatas|0,68;Rata-Rata|5,23
+2020	15-19|24,34;20-24|18,71;25-29|9,77;30-34|5,75;35-39|4,32;40-44|3,92;45-49|3,54;50-54|3,61;55-59|3,21;60 keatas|1,70;Rata-Rata|7,07
+2021	15-19|23,91;20-24|17,73;25-29|9,26;30-34|5,43;35-39|4,02;40-44|3,42;45-49|3,30;50-54|2,18;55-59|1,98;60 keatas|2,73;Rata-Rata|6,49
+2022	15-19|29,08;20-24|17,02;25-29|7,13;30-34|3,70;35-39|2,65;40-44|2,43;45-49|2,33;50-54|2,38;55-59|2,37;60 keatas|2,85;Rata-Rata|5,86
+2023	15-19|25,77;20-24|16,85;25-29|7,48;30-34|3,55;35-39|2,54;40-44|1,82;45-49|1,80;50-54|1,79;55-59|1,52;60 keatas|1,28;Rata-Rata|5,32
+2024	15-19|22,34;20-24|15,34;25-29|7,14;30-34|3,37;35-39|2,25;40-44|1,90;45-49|1,71;50-54|1,75;55-59|1,59;60 keatas|1,49;Rata-Rata|4,91
+2025	15-19|23,34;20-24|14,35;25-29|6,67;30-34|3,47;35-39|2,35;40-44|1,86;45-49|1,96;50-54|1,74;55-59|1,73;60 keatas|1,71;Rata-Rata|4,85

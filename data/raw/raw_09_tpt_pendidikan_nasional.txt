@@ -1,0 +1,10 @@
+# Sumber: BPS, Tingkat Pengangguran Terbuka Berdasarkan Tingkat Pendidikan (Persen; nasional, Sakernas Agustus)
+# URL: https://www.bps.go.id/id/statistics-table/2/MTE3OSMy/tingkat-pengangguran-terbuka-berdasarkan-tingkat-pendidikan.html
+# Terakhir diperbarui BPS: 30 Januari 2026; diambil 8 Desember 2026. Tahun 2019 kosong (-) di tabel ini.
+2019	Tidak/Belum Pernah Sekolah/Belum Tamat & Tamat SD|-;SMP|-;SMA umum|-;SMA Kejuruan|-;Diploma I/II/III|-;Universitas|-
+2020	Tidak/Belum Pernah Sekolah/Belum Tamat & Tamat SD|3,61;SMP|6,46;SMA umum|9,86;SMA Kejuruan|13,55;Diploma I/II/III|8,08;Universitas|7,35
+2021	Tidak/Belum Pernah Sekolah/Belum Tamat & Tamat SD|3,61;SMP|6,45;SMA umum|9,09;SMA Kejuruan|11,13;Diploma I/II/III|5,87;Universitas|5,98
+2022	Tidak/Belum Pernah Sekolah/Belum Tamat & Tamat SD|3,59;SMP|5,95;SMA umum|8,57;SMA Kejuruan|9,42;Diploma I/II/III|4,59;Universitas|4,80
+2023	Tidak/Belum Pernah Sekolah/Belum Tamat & Tamat SD|2,56;SMP|4,78;SMA umum|8,15;SMA Kejuruan|9,31;Diploma I/II/III|4,79;Universitas|5,18
+2024	Tidak/Belum Pernah Sekolah/Belum Tamat & Tamat SD|2,32;SMP|4,11;SMA umum|7,05;SMA Kejuruan|9,01;Diploma I/II/III|4,83;Universitas|5,25
+2025	Tidak/Belum Pernah Sekolah/Belum Tamat & Tamat SD|2,30;SMP|3,80;SMA umum|6,88;SMA Kejuruan|8,63;Diploma I/II/III|4,31;Universitas|5,39
