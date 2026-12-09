@@ -1,0 +1,39 @@
+provinsi,nama_tampil,wilayah,neet_pct,tpt_agu_pct,informal_pct,upah_agu_rp,miskin_mar_pct,pdd_15_24,kuadran,ikp,peringkat_ikp,klaster,nama_klaster,neet_jiwa_perkiraan,potensi_jika_ke_median
+MALUKU,Maluku,Maluku,28.49,6.27,66.06,3100805.0,15.38,352069.0,Rentan ganda,77.7,1,1,Rentan ganda,100304.0,32250.0
+ACEH,Aceh,Sumatera,24.52,5.64,63.91,2837520.0,12.33,957631.0,Rentan ganda,72.6,2,1,Rentan ganda,234811.0,49701.0
+SULAWESI UTARA,Sulawesi Utara,Sulawesi,29.52,5.99,54.56,3420935.0,6.71,406194.0,Rentan ganda,69.3,3,1,Rentan ganda,119908.0,41391.0
+SUMATERA BARAT,Sumatera Barat,Sumatera,18.42,5.62,64.33,2911450.0,5.35,981074.0,Pengangguran terbuka,65.6,4,2,Menengah,180714.0,0.0
+PAPUA BARAT DAYA,Papua Barat Daya,Papua,24.97,6.85,55.66,3837947.0,17.95,107257.0,Rentan ganda,64.6,5,1,Rentan ganda,26782.0,6049.0
+JAWA BARAT,Jawa Barat,Jawa,24.84,6.77,54.95,3768080.0,7.02,7971655.0,Rentan ganda,64.5,6,1,Rentan ganda,1980159.0,439238.0
+LAMPUNG,Lampung,Sumatera,18.07,4.21,64.72,2520619.0,10.0,1463448.0,Relatif aman,63.1,7,2,Menengah,264445.0,0.0
+SUMATERA UTARA,Sumatera Utara,Sumatera,17.42,5.32,57.26,2815066.0,7.36,2626686.0,Pengangguran terbuka,61.3,8,2,Menengah,457569.0,0.0
+JAWA TENGAH,Jawa Tengah,Jawa,16.67,4.66,58.79,2528470.0,9.48,5586412.0,Pengangguran terbuka,61.2,9,2,Menengah,931255.0,0.0
+MALUKU UTARA,Maluku Utara,Maluku,25.65,4.55,64.51,3620219.0,5.81,239664.0,Rentan ganda,60.7,10,1,Rentan ganda,61474.0,15147.0
+GORONTALO,Gorontalo,Sulawesi,23.9,3.42,61.14,2911813.0,13.24,209369.0,Pengangguran tersembunyi,59.9,11,2,Menengah,50039.0,9568.0
+KALIMANTAN BARAT,Kalimantan Barat,Kalimantan,19.63,4.82,56.39,2972111.0,6.16,940963.0,Rentan ganda,59.3,12,2,Menengah,184711.0,2823.0
+PAPUA,Papua,Papua,26.34,6.96,52.88,4426645.0,19.16,673050.0,Rentan ganda,59.1,13,1,Rentan ganda,177281.0,47181.0
+NUSA TENGGARA TIMUR,Nusa Tenggara Timur,Bali-Nusa Tenggara,17.62,3.31,68.44,2674136.0,18.6,970809.0,Relatif aman,58.4,14,2,Menengah,171057.0,0.0
+SULAWESI BARAT,Sulawesi Barat,Sulawesi,18.97,2.86,70.63,2698528.0,10.41,270418.0,Relatif aman,58.4,14,2,Menengah,51298.0,0.0
+SUMATERA SELATAN,Sumatera Selatan,Sumatera,21.35,3.69,63.13,3015055.0,10.15,1408210.0,Pengangguran tersembunyi,58.2,16,2,Menengah,300653.0,28446.0
+PAPUA BARAT,Papua Barat,Papua,24.64,4.55,63.19,3765973.0,20.66,209201.0,Rentan ganda,57.6,17,1,Rentan ganda,51547.0,11109.0
+NUSA TENGGARA BARAT,Nusa Tenggara Barat,Bali-Nusa Tenggara,16.37,3.06,68.42,2569181.0,11.78,896446.0,Relatif aman,57.1,18,2,Menengah,146748.0,0.0
+JAMBI,Jambi,Sumatera,19.46,4.26,57.27,2975646.0,7.19,602676.0,Rentan ganda,56.9,19,2,Menengah,117281.0,783.0
+SULAWESI SELATAN,Sulawesi Selatan,Sulawesi,19.2,4.21,60.45,3060385.0,7.6,1607115.0,Relatif aman,56.8,20,2,Menengah,308566.0,0.0
+BANTEN,Banten,Jawa,23.72,6.69,45.12,4062488.0,5.63,1984036.0,Rentan ganda,55.9,21,1,Rentan ganda,470613.0,87099.0
+BENGKULU,Bengkulu,Sumatera,18.61,3.41,65.17,2935681.0,12.08,342466.0,Relatif aman,55.8,22,2,Menengah,63733.0,0.0
+JAWA TIMUR,Jawa Timur,Jawa,16.76,3.88,61.73,2899074.0,9.5,5923697.0,Relatif aman,55.0,23,2,Menengah,992812.0,0.0
+SULAWESI TENGAH,Sulawesi Tengah,Sulawesi,20.14,2.92,64.57,3056120.0,10.92,520295.0,Pengangguran tersembunyi,53.6,24,2,Menengah,104787.0,4214.0
+RIAU,Riau,Sumatera,19.49,4.16,52.0,3144261.0,6.16,1134508.0,Pengangguran tersembunyi,52.5,25,2,Menengah,221116.0,1815.0
+SULAWESI TENGGARA,Sulawesi Tenggara,Sulawesi,19.84,3.31,61.13,3189724.0,10.54,493643.0,Pengangguran tersembunyi,52.2,26,2,Menengah,97939.0,2518.0
+KALIMANTAN SELATAN,Kalimantan Selatan,Kalimantan,18.59,4.16,53.48,3164480.0,3.84,674970.0,Relatif aman,52.0,27,2,Menengah,125477.0,0.0
+KEP. BANGKA BELITUNG,Kep. Bangka Belitung,Sumatera,18.16,4.45,51.29,3202690.0,5.0,250871.0,Pengangguran terbuka,51.5,28,2,Menengah,45558.0,0.0
+KALIMANTAN TENGAH,Kalimantan Tengah,Kalimantan,21.72,3.97,50.15,3451676.0,5.19,466051.0,Pengangguran tersembunyi,49.9,29,2,Menengah,101226.0,11139.0
+PAPUA SELATAN,Papua Selatan,Papua,21.95,4.04,65.88,4264963.0,19.71,85391.0,Pengangguran tersembunyi,48.3,30,1,Rentan ganda,18743.0,2237.0
+PAPUA TENGAH,Papua Tengah,Papua,21.18,3.62,84.72,4808336.0,28.9,217903.0,Pengangguran tersembunyi,47.5,31,3,Informal ekstrem,46152.0,4031.0
+DI YOGYAKARTA,DI Yogyakarta,Jawa,11.25,3.46,53.97,2924613.0,10.23,530597.0,Relatif aman,43.9,32,2,Menengah,59692.0,0.0
+KALIMANTAN UTARA,Kalimantan Utara,Kalimantan,18.88,3.85,48.44,3675921.0,5.54,127821.0,Relatif aman,43.4,33,2,Menengah,24133.0,0.0
+PAPUA PEGUNUNGAN,Papua Pegunungan,Papua,11.62,1.68,95.3,3941546.0,30.03,213313.0,Relatif aman,42.3,34,3,Informal ekstrem,24787.0,0.0
+KALIMANTAN TIMUR,Kalimantan Timur,Kalimantan,18.29,5.18,43.22,4475944.0,5.17,745987.0,Pengangguran terbuka,38.2,35,4,Perkotaan formal,136441.0,0.0
+KEP. RIAU,Kep. Riau,Sumatera,16.16,6.45,34.25,4768990.0,4.44,349407.0,Pengangguran terbuka,35.0,36,4,Perkotaan formal,56464.0,0.0
+DKI JAKARTA,DKI Jakarta,Jawa,12.83,6.05,36.63,4878943.0,4.28,1599184.0,Pengangguran terbuka,29.6,37,4,Perkotaan formal,205175.0,0.0
+BALI,Bali,Bali-Nusa Tenggara,5.33,1.49,50.47,3639413.0,3.72,652432.0,Relatif aman,19.8,38,2,Menengah,34775.0,0.0
