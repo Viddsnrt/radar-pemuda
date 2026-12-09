@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RADAR Pemuda: Paradoks Pengangguran Muda di 38 Provinsi Indonesia</title>
+<meta name="description" content="Dashboard interaktif: pengangguran nasional turun, tetapi pemuda tertinggal. Indeks Kerentanan Pemuda, kuadran pengangguran tersembunyi, tipologi provinsi, dan simulator kebijakan dari data resmi BPS.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/plus-jakarta-sans@5/index.css">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#peta">Lewati ke dashboard</a>
+
+<header class="topbar">
+  <a class="brand" href="#atas" aria-label="RADAR Pemuda, ke atas">
+    <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14" /><circle cx="16" cy="16" r="8.5" /><circle cx="16" cy="16" r="3" /><path d="M16 16 L28 9" /></svg>
+    <span>RADAR Pemuda</span>
+  </a>
+  <nav class="nav" aria-label="Bagian dashboard">
+    <a href="#atas">Paradoks</a>
+    <a href="#peta">Peta</a>
+    <a href="#kuadran">Kuadran</a>
+    <a href="#tipologi">Tipologi</a>
+    <a href="#pendidikan">Pendidikan</a>
+    <a href="#simulator">Simulator</a>
+    <a href="#sumut">Sumatera Utara</a>
+    <a href="#rekomendasi">Rekomendasi</a>
+    <a href="#data">Data &amp; metode</a>
+  </nav>
+  <div class="progress" aria-hidden="true"><span id="progress-bar"></span></div>
+</header>
+
+<main>
+<!-- ============================================================ HERO -->
+<section class="hero" id="atas">
+  <div class="wrap hero-grid">
+    <div class="hero-text">
+      <h1 id="judul">
+        <span class="h1-line">Pengangguran turun.</span>
+        <span class="h1-line h1-strong">Pemuda tertinggal.</span>
+      </h1>
+      <p class="lead">Angka pengangguran nasional terus membaik. Namun di kelompok usia 15–24 tahun, pengangguran justru naik, dan hampir satu dari lima pemuda tidak sekolah, tidak bekerja, dan tidak ikut pelatihan (NEET). RADAR Pemuda memetakan di mana kerentanan itu tersembunyi, dan apa yang bisa dilakukan.</p>
+    </div>
+    <div class="hero-paradox" aria-label="Ringkasan paradoks Agustus 2025 ke Agustus 2026">
+      <div class="pair pair-down">
+        <p class="pair-label">Pengangguran semua umur</p>
+        <p class="pair-values"><span id="h-nas-a"></span><span class="arrow" aria-hidden="true"></span><span id="h-nas-b"></span></p>
+        <p class="pair-note" id="h-nas-d"></p>
+      </div>
+      <div class="pair pair-up">
+        <p class="pair-label">Pengangguran usia 15–24 tahun</p>
+        <p class="pair-values"><span id="h-muda-a"></span><span class="arrow" aria-hidden="true"></span><span id="h-muda-b"></span></p>
+        <p class="pair-note" id="h-muda-d"></p>
+      </div>
+      <p class="pair-src">TPT Agustus 2025 ke Agustus 2026. Sumber: BPS (tabel TPT menurut provinsi; rilis 5 November 2026 untuk usia 15–24).</p>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <div class="ticker" role="list">
+      <div role="listitem"><b id="t-neet"></b><span>pemuda 15–24 tahun berstatus NEET pada 2025</span></div>
+      <div role="listitem"><b id="t-neet-jiwa"></b><span>perkiraan jumlah pemuda NEET di 38 provinsi</span></div>
+      <div role="listitem"><b id="t-sembunyi"></b><span>provinsi dengan pengangguran tersembunyi</span></div>
+      <div role="listitem"><b id="t-univ"></b><span>TPT lulusan universitas, satu-satunya jenjang yang naik sejak 2022</span></div>
+    </div>
+  </div>
+
+  <div class="wrap two-col">
+    <div class="panel">
+      <div class="panel-head">
+        <h2 class="h3">Pengangguran menurut kelompok umur, 2019–2025</h2>
+        <p class="muted">Klik nama di legenda untuk menyembunyikan atau menampilkan garis.</p>
+      </div>
+      <div id="c-umur" class="chart h320" role="img" aria-label="Grafik garis TPT menurut kelompok umur"></div>
+      <p class="src">Sumber: BPS, Tingkat Pengangguran Terbuka Berdasarkan Kelompok Umur (Agustus).</p>
+    </div>
+    <div class="goals">
+      <h2 class="h3">Pertanyaan yang dijawab dashboard ini</h2>
+      <ol class="qlist">
+        <li><a href="#kuadran">Provinsi mana yang angka penganggurannya terlihat rendah, tetapi banyak pemudanya NEET?</a></li>
+        <li><a href="#tipologi">Seperti apa karakter provinsi dengan kerentanan pemuda tertinggi, dan bagaimana mengelompokkannya?</a></li>
+        <li><a href="#simulator">Berapa banyak pemuda yang bisa menjadi produktif jika NEET di setiap provinsi diturunkan?</a></li>
+      </ol>
+      <p class="muted small">Semua angka di halaman ini dihitung dari tabel resmi BPS. Daftar tabel, metode, dan batasan data ada di bagian <a href="#data">Data &amp; metode</a>.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ PETA -->
+<section class="sec" id="peta">
+  <div class="wrap">
+    <header class="sec-head">
+      <h2>Peta kerentanan pemuda</h2>
+      <p class="lead-sm">Pilih indikator dan tahun, lalu klik provinsi untuk melihat profilnya. Tombol putar menjalankan perubahan dari tahun ke tahun.</p>
+    </header>
+    <div class="controls" role="group" aria-label="Pengaturan peta">
+      <div class="seg" id="seg-indikator" role="radiogroup" aria-label="Indikator"></div>
+      <div class="year-ctl">
+        <button class="btn-icon" id="play" aria-label="Putar animasi tahun"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5v11l9-5.5z"/></svg></button>
+        <input type="range" id="yr" min="2019" max="2026" step="1" value="2025" aria-label="Tahun">
+        <output id="yr-out" for="yr">2025</output>
+      </div>
+      <label class="chk"><input type="checkbox" id="mode-ubah"> Tampilkan perubahan dari tahun sebelumnya</label>
+      <label class="search"><span class="sr">Cari provinsi</span><input type="search" id="cari" list="dl-prov" placeholder="Cari provinsi"><datalist id="dl-prov"></datalist></label>
+    </div>
+    <div class="map-grid">
+      <div class="panel map-panel">
+        <p class="map-title" id="map-title"></p>
+        <div id="c-peta" class="chart h460" role="img" aria-label="Peta choropleth 38 provinsi"></div>
+        <p class="src" id="map-src"></p>
+      </div>
+      <aside class="panel detail" id="detail" aria-live="polite">
+        <div class="detail-empty" id="detail-empty" hidden>
+          <p class="h3">Klik sebuah provinsi</p>
+          <p class="muted">Profil kerentanan, tren, kuadran, dan kelompoknya akan muncul di sini. Sumatera Utara ditampilkan sebagai contoh.</p>
+        </div>
+        <div class="detail-body" id="detail-body">
+          <p class="detail-region" id="d-wilayah"></p>
+          <h3 class="detail-name" id="d-nama"></h3>
+          <div class="detail-tags" id="d-tags"></div>
+          <div id="c-radar" class="chart h220" role="img" aria-label="Profil kerentanan provinsi"></div>
+          <p class="muted small">Skor 0–100 per indikator (100 = paling rentan di antara 38 provinsi). Garis abu-abu = median 38 provinsi.</p>
+          <div id="c-tren" class="chart h170" role="img" aria-label="Tren indikator provinsi dibanding nasional"></div>
+          <dl class="kv" id="d-kv"></dl>
+        </div>
+      </aside>
+    </div>
+    <div class="panel rank-panel">
+      <div class="panel-head row-between">
+        <h3 class="h3" id="rank-title"></h3>
+        <p class="muted small">Arahkan kursor ke batang untuk menyorot provinsi di peta.</p>
+      </div>
+      <div id="c-rank" class="chart h520" role="img" aria-label="Peringkat provinsi"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ KUADRAN -->
+<section class="sec alt" id="kuadran">
+  <div class="wrap">
+    <header class="sec-head">
+      <h2>Pengangguran tersembunyi</h2>
+      <p class="lead-sm">Tiap titik adalah satu provinsi. Garis putus-putus adalah median 38 provinsi. Provinsi di kiri atas punya pengangguran terbuka yang rendah, tetapi porsi pemuda NEET-nya tinggi: masalahnya tidak terlihat dari angka TPT.</p>
+    </header>
+    <div class="controls" role="group" aria-label="Pengaturan kuadran">
+      <div class="seg" id="seg-kuadran-tahun" role="radiogroup" aria-label="Tahun"></div>
+      <div class="chips" id="chips-kuadran" role="group" aria-label="Sorot kuadran"></div>
+    </div>
+    <div class="quad-grid">
+      <div class="panel">
+        <div id="c-kuadran" class="chart h520" role="img" aria-label="Diagram sebar TPT dan NEET per provinsi"></div>
+        <p class="src">Gulir di atas grafik untuk memperbesar area yang padat. Ukuran titik = jumlah penduduk 15–24 tahun (2026). Sumber: BPS, tabel NEET, TPT menurut provinsi, dan penduduk menurut kelompok umur.</p>
+      </div>
+      <div class="quad-side">
+        <div class="callout" id="quad-callout"></div>
+        <div class="quad-list" id="quad-list"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ TIPOLOGI -->
+<section class="sec" id="tipologi">
+  <div class="wrap">
+    <header class="sec-head">
+      <h2>Empat tipe provinsi</h2>
+      <p class="lead-sm">K-Means mengelompokkan 38 provinsi berdasarkan NEET, TPT, pekerja informal, dan upah tahun 2025. Tiap tipe butuh kebijakan yang berbeda. Klik peta kecil untuk melihat anggotanya.</p>
+    </header>
+    <div class="multiples" id="multiples"></div>
+    <div class="two-col">
+      <div class="panel">
+        <div class="panel-head"><h3 class="h3">Profil rata-rata tiap tipe</h3><p class="muted small">Warna sel membandingkan keempat tipe: makin gelap, makin tinggi nilainya.</p></div>
+        <div class="table-wrap"><table class="profil" id="tbl-profil"></table></div>
+      </div>
+      <div class="panel">
+        <div class="panel-head"><h3 class="h3">Kenapa 4 kelompok?</h3><p class="muted small">Dipilih k dengan silhouette tertinggi di antara k = 3–5, dengan syarat setiap kelompok berisi minimal 2 provinsi dan hasilnya sama di 20 random seed.</p></div>
+        <div id="c-silhouette" class="chart h260" role="img" aria-label="Skor silhouette untuk tiap jumlah kelompok"></div>
+        <div class="members" id="members"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ PENDIDIKAN -->
+<section class="sec alt" id="pendidikan">
+  <div class="wrap">
+    <header class="sec-head">
+      <h2>Pendidikan tinggi belum jaminan kerja</h2>
+      <p class="lead-sm">Pengangguran turun di hampir semua jenjang pendidikan sejak 2022, kecuali satu.</p>
+    </header>
+  </div>
+  <div class="wrap two-col wide-left">
+    <div class="panel">
+      <div class="panel-head"><h2 class="h3">Pengangguran menurut pendidikan, 2020–2025</h2><p class="muted small">Pilih jenjang untuk disorot.</p></div>
+      <div class="chips" id="chips-didik" role="group" aria-label="Sorot jenjang pendidikan"></div>
+      <div id="c-didik" class="chart h360" role="img" aria-label="Grafik garis TPT menurut jenjang pendidikan"></div>
+      <p class="src">Sumber: BPS, Tingkat Pengangguran Terbuka Berdasarkan Tingkat Pendidikan (nasional, Agustus). Data 2019 tidak tersedia di tabel ini.</p>
+    </div>
+    <div class="callout big" id="didik-callout"></div>
+  </div>
+</section>
+
+<!-- ============================================================ SIMULATOR -->
+<section class="sec" id="simulator">
+  <div class="wrap">
+    <header class="sec-head">
+      <h2>Simulator kebijakan</h2>
+      <p class="lead-sm">Dua alat untuk menguji asumsi: ubah bobot Indeks Kerentanan Pemuda dan lihat peringkat bergeser, atau tetapkan target NEET dan hitung berapa pemuda yang bisa menjadi produktif.</p>
+    </header>
+
+    <div class="sim-grid">
+      <div class="panel">
+        <div class="panel-head"><h3 class="h3">Bobot Indeks Kerentanan Pemuda (2025)</h3><p class="muted small">Skor 0–100 dari normalisasi min-max empat indikator. Upah dibalik: makin tinggi upah, makin kecil kerentanannya.</p></div>
+        <div class="presets" id="presets"></div>
+        <div class="sliders" id="sliders"></div>
+        <div class="sim-stats" id="sim-stats"></div>
+      </div>
+      <div class="panel">
+        <p class="map-title">Peringkat IKP 2025 dengan bobot pilihanmu</p><p class="muted small">Biru tua = 10 provinsi paling rentan. Arahkan kursor untuk melihat perubahan urutan.</p><div id="c-ikp" class="chart h720" role="img" aria-label="Peringkat Indeks Kerentanan Pemuda"></div>
+      </div>
+    </div>
+
+    <div class="sim-grid">
+      <div class="panel">
+        <div class="panel-head"><h3 class="h3">Target NEET</h3><p class="muted small">Provinsi dengan NEET di atas target dianggap turun tepat ke target. Provinsi yang sudah di bawah target tidak dihitung.</p></div>
+        <div class="presets" id="presets-target"></div>
+        <label class="slider-row big">
+          <span>Target NEET</span>
+          <input type="range" id="target" min="10" max="25" step="0.1">
+          <output id="target-out"></output>
+        </label>
+        <p class="counter"><b id="potensi"></b><span>pemuda berpotensi menjadi produktif</span></p>
+        <p class="muted small" id="potensi-note"></p>
+      </div>
+      <div class="panel">
+        <div id="c-potensi" class="chart h420" role="img" aria-label="Kontribusi tiap provinsi terhadap potensi pemuda produktif"></div>
+        <p class="src">Perkiraan = selisih NEET 2025 terhadap target × penduduk 15–24 tahun 2026. Ini hitungan ilustratif, bukan proyeksi.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ SUMUT -->
+<section class="sec alt" id="sumut">
+  <div class="wrap">
+    <header class="sec-head">
+      <h2>Lebih dekat: 33 kabupaten/kota di Sumatera Utara</h2>
+      <p class="lead-sm">Penerapan di daerah kami sendiri. Pengangguran terbuka menumpuk di kota, sementara kabupaten di kawasan Danau Toba mencatat angka terendah.</p>
+    </header>
+    <div class="controls" role="group" aria-label="Pengaturan Sumatera Utara">
+      <div class="seg" id="seg-sumut-jenis" role="radiogroup" aria-label="Jenis wilayah"></div>
+      <div class="seg" id="seg-sumut-mode" role="radiogroup" aria-label="Tampilan"></div>
+      <label class="chk"><input type="checkbox" id="toba" checked> Sorot kawasan Danau Toba</label>
+    </div>
+    <div class="two-col wide-left">
+      <div class="panel">
+        <div id="c-sumut" class="chart h760" role="img" aria-label="TPT kabupaten/kota Sumatera Utara"></div>
+        <p class="src">Sumber: BPS, Tingkat Pengangguran Terbuka menurut Jenis Kelamin dan Kabupaten/Kota (Agustus 2024 dan 2025).</p>
+      </div>
+      <div class="sumut-side" id="sumut-side"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ REKOMENDASI -->
+<section class="sec" id="rekomendasi">
+  <div class="wrap">
+    <header class="sec-head">
+      <h2>Temuan utama dan rekomendasi</h2>
+      <p class="lead-sm">Setiap rekomendasi diturunkan dari hasil analisis di atas, lengkap dengan dasar datanya.</p>
+    </header>
+    <div class="insights" id="insights"></div>
+    <h3 class="h3 mt">Rekomendasi per tipe provinsi</h3>
+    <div class="recs" id="recs"></div>
+  </div>
+</section>
+
+<!-- ============================================================ DATA & METODE -->
+<section class="sec alt" id="data">
+  <div class="wrap">
+    <header class="sec-head">
+      <h2>Data, metode, dan batasan</h2>
+      <p class="lead-sm">Seluruh data berasal dari tabel statistik resmi BPS dan diambil pada 8 Desember 2026. Tidak ada data sintetik.</p>
+    </header>
+    <div class="panel">
+      <div class="panel-head row-between"><h3 class="h3">Dataset</h3><div class="btns"><button class="btn" id="dl-csv">Unduh data provinsi (CSV)</button></div></div>
+      <div class="table-wrap"><table class="tbl" id="tbl-sumber"></table></div>
+    </div>
+    <div class="three-col">
+      <div class="panel prose">
+        <h3 class="h3">Indeks Kerentanan Pemuda</h3>
+        <p>Empat indikator 2025 (NEET, TPT Agustus, porsi pekerja informal, rata-rata upah buruh Agustus) dinormalisasi min-max ke 0–1 di antara 38 provinsi. Upah dibalik (1 − nilai). Indeks = rata-rata berbobot × 100. Bobot awal sama; uji sensitivitas memberi bobot ganda pada satu indikator dan menghasilkan korelasi peringkat Spearman 0,87–0,95 terhadap versi awal.</p>
+      </div>
+      <div class="panel prose">
+        <h3 class="h3">Kuadran dan tipologi</h3>
+        <p>Kuadran membandingkan TPT dan NEET tiap provinsi dengan median 38 provinsi. Tipologi memakai K-Means (scikit-learn, n_init = 50) pada empat indikator yang distandardisasi. Analisisnya deskriptif-asosiatif dan tidak mengklaim hubungan sebab-akibat.</p>
+      </div>
+      <div class="panel prose">
+        <h3 class="h3">Batasan</h3>
+        <p>TPT, NEET, dan pekerja informal berasal dari survei sampel (Sakernas), jadi selisih kecil antartahun perlu dibaca hati-hati. TPT per kelompok umur dan per pendidikan hanya tersedia nasional. Empat provinsi baru di Papua belum terpisah sebelum 2024. NEET dan pekerja informal 2026 belum dirilis.</p>
+      </div>
+    </div>
+    <div class="panel">
+      <div class="panel-head row-between"><h3 class="h3">Tabel lengkap 38 provinsi, 2025</h3><p class="muted small">Klik judul kolom untuk mengurutkan.</p></div>
+      <div class="table-wrap tall"><table class="tbl sortable" id="tbl-prov"></table></div>
+    </div>
+    <div class="panel prose ai">
+      <h3 class="h3">Penggunaan AI</h3>
+      <p>Claude (Anthropic) dipakai untuk brainstorming topik, penelusuran tabel BPS, bantuan coding (Python dan JavaScript), dan perbaikan bahasa. AI tidak dipakai untuk membuat data atau mengubah hasil analisis; semua angka dihitung ulang dari tabel BPS oleh skrip di repositori.</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-grid">
+    <p><b>RADAR Pemuda</b>. Karya untuk AI &amp; Coding Dashboard Challenge, Festival &amp; Expo Sains Data Nasional 2026. Tim mahasiswa Institut Teknologi Del.</p>
+    <p class="muted small">Peta: Deny Herianto, Indonesia GeoJSON 38 provinsi (CC BY 4.0), koordinat disederhanakan. Grafik: Apache ECharts. Huruf: Plus Jakarta Sans.</p>
+  </div>
+</footer>
+
+<div class="tip-layer" id="toast" role="status" aria-live="polite"></div>
+<script src="assets/vendor/echarts.min.js"></script>
+<script src="assets/data.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
